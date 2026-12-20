@@ -188,3 +188,8 @@ AI content (Generation, Optimization, Performance)
 
 https://thundercontent.com/ \
 Generate Content with AI
+
+### SealedIn
+
+https://sealedin.ai/ \
+Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.
