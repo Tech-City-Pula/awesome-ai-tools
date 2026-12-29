@@ -129,6 +129,11 @@ Make short-form vids from long-form content in just a few clicks
 https://www.trymaverick.com/ \
 Generate personalized videos at scale
 
+### LobbyClip
+
+https://www.lobbyclip.com/ \
+Two-photo duo clips for friends, couples or pets; paid video generation with separate free photo-layout PNG downloads.
+
 ### Quickchat
 
 https://www.quickchat.ai/ \
